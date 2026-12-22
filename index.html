@@ -186,7 +186,7 @@
       return abrirQuiz();
     }
     var feito = lerFeito();
-    if (feito){
+    if (feito && !q.liberado){
       var usadas = feito.tentativas || 1;
       $('b-nota').textContent = feito.nota != null ? fmt(feito.nota) + ' / ' + fmt(feito.max) : '';
       if (feito.saiu) $('b-msg').textContent = 'Você saiu da página durante o quiz e a tentativa foi encerrada. Suas respostas até aquele momento foram registradas.';
